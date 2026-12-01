@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f8f9fa;
+  color: #222222;
+}
+
+header {
+  background-color: #052c6c;
+  height: 100px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 30px 30px 0 0 ;
+}
+
+#titlee {
+  color: white;
+  margin: 0%;
+  font-size: 40px;
+
+}
+
+header div a {
+  color: white;
+  margin-right: 20px;
+  font-size: 20px;
+  float: right;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#cs {
+  background-color: #0A2A5E;
+  color: white;
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 20px;
+  padding-right: 20px;
+
+}
+
+#cs h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+#cs p {
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+#cs a {
+  display: inline-block;
+  background-color: #ff6b00;
+  color: white;
+  text-decoration: none;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section {
+  height: 900px;
+  background-color: antiquewhite;
+}
+
+h2 {
+  text-align: center;
+  margin: auto;
+  font-size: 60px;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.even {
+  height: 400px;
+  width: 30%;
+  display: inline-block;
+  margin-left: 40px;
+  margin-top: 150px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.inside{
+  height: 180px;
+  background-color: #ff6b00;
+  color: #222222;
+  border-radius: 20px;
+  text-align: center;
+  margin-top: -30px;
+  padding-top: 30px;
+
+}
+footer {
+  background-color: #0A2A5E;
+  color: white;
+  text-align: center;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 0 0 30px 30px;
+  height: 30px;
+}
+img{
+  margin: 0;
+  border-radius: 20px;
+
+}

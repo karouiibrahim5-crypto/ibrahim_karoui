@@ -1,0 +1,48 @@
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 70px;
+
+}
+
+div {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding-bottom: 30px;
+    margin-left: 400px;
+    margin-right: 400px;
+    height: 800px;
+
+
+}
+
+label {
+    font-size: 25px;
+    font-family: cursive;
+}
+
+.inpt {
+    padding-left: 80px;
+    padding-right: 80px;
+    width: 500px;
+    height: 30px;
+
+
+}
+
+p{
+    font-style: italic;
+    margin-top: 300px;
+    font-size: 20px;
+}
+.btn {
+    margin: 20px;
+    font-size: 20px;
+    border-radius: 15px;
+    width: 200px;
+    height: 40px;
+    font-family: cursive;
+
+}
+body{
+    background-color: #e8eadd;
+}
